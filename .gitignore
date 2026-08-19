@@ -1,0 +1,26 @@
+*.iml
+.gradle/
+/local.properties
+.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+app/build/
+app/release/
+
+# Keep the wrapper jar (it is committed on purpose so CI/clone works without a system Gradle).
+!gradle/wrapper/gradle-wrapper.jar
+
+# Personal Alipay collection QR code images — never commit real payment QR codes.
+付款码.jpg
+xboard-plugin/PersonalAlipay/assets/qrcode.jpg
+
+# One-off deployment helper script, not part of the plugin itself.
+xboard-plugin/_install.php
+
+# Local Claude Code session state.
+.claude/

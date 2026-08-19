@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Default (release) network security policy: cleartext HTTP is disabled everywhere.
+  The webhook secret and payment amounts must only ever travel over HTTPS.
+  A debug-only override with cleartext allowed for local test servers lives at
+  src/debug/res/xml/network_security_config.xml and is never packaged into release builds.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

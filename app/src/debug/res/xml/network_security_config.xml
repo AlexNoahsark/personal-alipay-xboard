@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Debug-only override: permits plain HTTP so the app can be pointed at a local
+  test backend (e.g. http://10.0.2.2:xxxx) while developing. This file only
+  exists in the debug source set and is never included in a release build,
+  so release APKs always enforce HTTPS via the main network_security_config.xml.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
